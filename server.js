@@ -2622,21 +2622,24 @@ const sendWelcomeEmail = async (email) => {
   const textContent = `
 Välkommen till Tivly!
 
-Hej och välkommen! 👋
+Hej och varmt välkommen!
 
-Tivly är AI-driven mötesdokumentation som lyssnar, transkriberar och sammanfattar automatiskt. Fokusera på mötet – vi tar hand om resten.
+Vi är glada att ha dig ombord. Tivly hjälper dig att organisera och dokumentera möten på ett enkelt och effektivt sätt.
 
-Vad Tivly gör för dig:
-→ AI-transkribering på svenska med precision
-→ Automatiska sammanfattningar och insikter
-→ AI-chatassistent för alla dina möten
-→ Dela och exportera enkelt till Word/PDF
+Vad du kan göra med Tivly:
+• Skapa och organisera mötesanteckningar
+• Dela protokoll via e-post
+• Hantera mappar för olika projekt
+• Spara viktiga beslut och åtgärdspunkter
 
-Kom igång: ${appUrl}
+Kom igång nu: ${appUrl}
 
-Frågor? Svara på detta mail eller besök vår FAQ.
+Har du frågor? Svara bara på det här mailet så hjälper vi dig.
 
-© ${new Date().getFullYear()} Tivly
+Med vänliga hälsningar,
+Tivly-teamet
+
+© ${new Date().getFullYear()} Tivly. Alla rättigheter förbehållna.
   `.trim();
 
   try {

@@ -1,10 +1,13 @@
 .env
 firebase-key.json
 node_modules/
-users/
 agendas/
 invites/
 data/
+routes/matcher.js
+routes/matcher.js.before-simplify
+scripts/fetch-historical-matches.js
+scripts/simplify-matches.sh
 *.log
 .DS_Store
 .vscode/

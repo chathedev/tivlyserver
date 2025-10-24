@@ -1,0 +1,55 @@
+{
+  "email": "vildewretling@gmail.com",
+  "passwordHash": null,
+  "plan": "plus",
+  "meetingCount": 0,
+  "paymentStatus": "paid",
+  "googleId": "115156821048844521223",
+  "createdAt": "2025-10-24T19:30:39.955Z",
+  "updatedAt": "2025-10-24T19:30:39.958Z",
+  "lastLoginAt": "2025-10-24T19:30:39.955Z",
+  "isVerified": true,
+  "primaryIp": "83.250.213.223",
+  "lastIp": "83.250.213.223",
+  "ipAddresses": [
+    "83.250.213.223"
+  ],
+  "primaryDevice": "TW96aWxsYS81LjAgKE1hY2ludG9zaDsg",
+  "lastDevice": "TW96aWxsYS81LjAgKE1hY2ludG9zaDsg",
+  "deviceIds": [
+    "TW96aWxsYS81LjAgKE1hY2ludG9zaDsg"
+  ],
+  "primaryBrowserId": "634de60a-f516-4d7a-8c41-8846eb027e04",
+  "lastBrowserId": "634de60a-f516-4d7a-8c41-8846eb027e04",
+  "browserIds": [
+    "634de60a-f516-4d7a-8c41-8846eb027e04"
+  ],
+  "folders": [
+    {
+      "id": "09907629-6592-4dd4-ab55-12ebbd56ca47",
+      "name": "__Trash",
+      "color": null,
+      "icon": "🗑️",
+      "sortOrder": 999,
+      "metadata": {
+        "systemFolder": true
+      },
+      "createdAt": "2025-10-24T19:30:39.956Z",
+      "updatedAt": "2025-10-24T19:30:39.956Z"
+    }
+  ],
+  "meetings": [],
+  "unlimitedInvite": null,
+  "stripe": {
+    "customerId": null,
+    "subscriptionId": null,
+    "priceId": null,
+    "lastEventId": null,
+    "lastSyncAt": null,
+    "cancelAtPeriodEnd": false
+  },
+  "verifiedAt": "2025-10-24T19:30:39.955Z",
+  "verificationCode": null,
+  "verificationExpiresAt": null,
+  "lastVerificationSentAt": null
+}
